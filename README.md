@@ -1,16 +1,22 @@
-<<<<<<< HEAD
+#  Task Kernel Web App
 
-  # engg todo Web App
+## Project Overview
+Task Kernel Web App is a task management application designed for engineering students and professionals to efficiently organize their daily tasks. Users can create, update, and delete tasks, categorize them by subject, and track progress via a clean and intuitive dashboard interface.
 
-  This is a code bundle for engg todo Web App. The original project is available at https://www.figma.com/design/qpcvM0JwY209JEhjKKgRWS/engg-todo-Web-App.
+---
 
-  ## Running the code
+## Tech Stack
+- **Frontend:** HTML, CSS, JavaScript, Bootstrap  
+- **Version Control:** Git & GitHub  
 
-  Run `npm i` to install the dependencies.
+---
 
-  Run `npm run dev` to start the development server.
-  
-=======
-# WebSprint
-Productivity App
->>>>>>> 9dfd3e1dda3e206ade81b3652f28918856945893
+## How to Run the Project
+
+### Prerequisites
+- Git installed
+
+### Steps
+1. **Clone the repository**
+```bash
+git clone https://github.com/vmp0059/WebSprint.git
