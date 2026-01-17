@@ -6,7 +6,7 @@ Task Kernel Web App is a task management application designed for engineering st
 ---
 
 ## Tech Stack
-- **Frontend:** HTML, CSS, JavaScript, Bootstrap  
+- **Frontend:** HTML, CSS, TypeScript 
 - **Version Control:** Git & GitHub  
 
 ---
